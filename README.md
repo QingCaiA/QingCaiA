@@ -2,7 +2,7 @@
 
 [中文说明](#中文说明)
 
-An open archive of an exploratory, Codex-assisted mathematics research campaign (12–13 December 2026). All results and preprints are unreviewed; scope, human–AI roles, and verification limits are documented in [`codex-math-research-audit`](https://github.com/QingCaiA/codex-math-research-audit).
+Codex-assisted mathematics & Lean 4 archive (Dec 12–13, 2026).
 
 ### Featured
 
@@ -34,13 +34,13 @@ An open archive of an exploratory, Codex-assisted mathematics research campaign 
 - [inverse-complete-mappings](https://github.com/QingCaiA/inverse-complete-mappings) — Green D-class chain criterion for inverse semigroups (Lean 4)
 - [inverse-cm-row-replacement](https://github.com/QingCaiA/inverse-cm-row-replacement) — Finite row replacement criteria; general reduction is conditional (Lean 4)
 
-Other public repositories belong to the same experiment and are indexed through `rainbow-quota-atlas` or `codex-math-research-audit`. Counterexamples and corrections are welcome via Issues.
+Other public repositories belong to the same experiment and are indexed through `rainbow-quota-atlas` or `codex-math-research-audit`. Preprints are not peer reviewed; counterexamples and corrections are welcome via Issues.
 
 ---
 
 ## 中文说明
 
-2026 年 12 月 12–13 日一次探索性 Codex 辅助数学研究实验的公开归档。全部结果与预印本均未经外部同行评审；范围、人机分工与核验边界见 [`codex-math-research-audit`](https://github.com/QingCaiA/codex-math-research-audit)。
+Codex 辅助数学与 Lean 4 归档（2026 年 12 月 12–13 日）。
 
 ### 核心入口
 
@@ -72,4 +72,4 @@ Other public repositories belong to the same experiment and are indexed through 
 - [inverse-complete-mappings](https://github.com/QingCaiA/inverse-complete-mappings) — 逆半群完全映射的 Green D-类链判据（Lean 4）
 - [inverse-cm-row-replacement](https://github.com/QingCaiA/inverse-cm-row-replacement) — 有限行替换判据；一般归约为条件性结果（Lean 4）
 
-其余公开仓库同属本次实验，多数已由 `rainbow-quota-atlas` 或 `codex-math-research-audit` 收录。欢迎通过各仓库 Issues 提交反例与勘误。
+其余公开仓库同属本次实验，多数已由 `rainbow-quota-atlas` 或 `codex-math-research-audit` 收录。预印本未经同行评审，欢迎通过各仓库 Issues 提交反例与勘误。
