@@ -6,15 +6,9 @@ I explore how AI can help with mathematical research and how others can check th
 
 ## Research tools
 
-**What changes if we drop the word “finite” from a theorem?** An injective self-map of a finite set is surjective. On the nonnegative integers, `n ↦ n + 1` is still injective but misses 0.
-
-Three local Python demos explore this example. Each runs on its own without Lean or an AI account. The READMEs are in Chinese.
-
-| Tool | Try it |
-| --- | --- |
-| [MathAtlas](https://github.com/QingCaiA/math-atlas) | Find the theorem and a counterexample to the claim without the finiteness assumption. |
-| [AgentAtlas](https://github.com/QingCaiA/AgentAtlas) | Check the summary against a saved copy of the original source. |
-| [MathModules](https://github.com/QingCaiA/MathModules) | Trace a goal back through given rules to see which assumption is missing. |
+- **[MathAtlas](https://github.com/QingCaiA/math-atlas)** organizes mathematical results in a local database. It links each result to its scope, sources and any recorded counterexamples. Users can search the contents of indexed text files and look up Lean declarations.
+- **[AgentAtlas](https://github.com/QingCaiA/AgentAtlas)** keeps a local history of research records. It imports data from MathAtlas and stores a snapshot of each revision without modifying the source database. Users can retrieve revision records, the corresponding source text and an event log.
+- **[MathModules](https://github.com/QingCaiA/MathModules)** analyzes the assumptions needed for a proof. It works backward from a goal to identify missing or blocked assumptions on each candidate route and check whether several conditions can bind to the same object. Its results are limited to the supplied inputs and encoded symbolic rules. They do not replace a mathematical proof.
 
 ## Mathematics
 
@@ -37,15 +31,9 @@ Lean checks a proof against its formal statement. Whether that statement capture
 
 ### 科研工具
 
-**定理里少了“有限”两个字，会怎样？** 有限集合到自身的单射一定是满射。换成非负整数，映射 `n ↦ n + 1` 仍是单射，却漏掉了 0。
-
-三个工具用同一个例子演示怎样找回这个条件。每个示例都能单独在本地用 Python 运行，无需 Lean 或大模型账号。
-
-| 工具 | 可以试什么 |
-| --- | --- |
-| [MathAtlas](https://github.com/QingCaiA/math-atlas) | 查回定理、适用条件和去掉条件后的反例。 |
-| [AgentAtlas](https://github.com/QingCaiA/AgentAtlas) | 对照当时保存的原文，检查摘要有没有漏掉“有限”。 |
-| [MathModules](https://github.com/QingCaiA/MathModules) | 从目标沿给定规则反推，找出还缺的前提。 |
+- **[MathAtlas](https://github.com/QingCaiA/math-atlas)** 是本地数学研究资料库。它将研究结论与适用范围、来源文件和已记录的反例关联起来，支持检索已索引的文本内容和查询 Lean 声明。
+- **[AgentAtlas](https://github.com/QingCaiA/AgentAtlas)** 用于追溯研究记录的变化。它从 MathAtlas 单向导入数据，在本地按版本保存快照，不改动原库。用户可以查阅各版本的研究记录、对应原文和事件日志。
+- **[MathModules](https://github.com/QingCaiA/MathModules)** 用于分析证明所需的前提。它从目标反推，列出各条候选路线中缺失或受阻的前提，并检查多项条件能否绑定同一对象。分析结果仅适用于给定的输入和已编码的符号规则，不能替代数学证明。
 
 ### 数学研究
 
